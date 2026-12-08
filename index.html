@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#e3ebfb">
+<meta name="format-detection" content="telephone=no">
+<title>Ma vie</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Ma vie">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+  <script type="module" crossorigin src="./assets/index-oeaHAgKr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DxpenGb_.css">
+</head>
+<body>
+<div class="app" id="app"></div>
+<input type="file" id="scan-input" accept="image/*" capture="environment" hidden>
+
+<nav class="tabs" aria-label="Navigation">
+  <div class="inner">
+    <button class="tab" data-view="home"></button>
+    <button class="tab" data-view="contracts"></button>
+    <button class="cam" id="cam" aria-label="Scanner un document"></button>
+    <button class="tab" data-view="spend"></button>
+    <button class="tab" data-view="docs"></button>
+  </div>
+</nav>
+
+<dialog id="dlg"><div class="sheet" id="dlg-body"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+</body>
+</html>
